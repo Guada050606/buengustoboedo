@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Buen Gusto Boedo</title>
+<style>
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#fafafa;color:#222}
+header{background:#111;padding:15px 30px;position:sticky;top:0}
+nav{display:flex;justify-content:space-between;align-items:center}
+.logo{height:70px}
+.menu a{color:#fff;text-decoration:none;margin:0 12px}
+.hero{height:85vh;background:url('https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=1600&auto=format&fit=crop') center/cover;display:flex;align-items:center;justify-content:center}
+.hero-box{background:rgba(0,0,0,.6);color:white;padding:35px;border-radius:18px;text-align:center;max-width:700px}
+.btn{background:#f57c00;color:white;padding:14px 24px;border-radius:30px;text-decoration:none;font-weight:bold}
+section{padding:70px 20px;max-width:1200px;margin:auto}
+h2{text-align:center;color:#f57c00}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.12)}
+.card img{width:100%;height:180px;object-fit:cover}
+.card h3{text-align:center}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.price{background:white;padding:20px;border-radius:15px;box-shadow:0 3px 12px rgba(0,0,0,.12)}
+.delivery{background:#f57c00;color:white;text-align:center;border-radius:20px;padding:40px}
+.locals{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.local{background:white;padding:20px;border-radius:15px;box-shadow:0 3px 12px rgba(0,0,0,.12)}
+footer{background:#111;color:white;text-align:center;padding:25px}
+.whatsapp{position:fixed;right:20px;bottom:20px;width:65px;height:65px;border-radius:50%;background:#25D366;color:white;text-decoration:none;font-size:32px;display:flex;align-items:center;justify-content:center}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<img src='logo.png' class='logo'>
+<div class='menu'>
+<a href='#productos'>Productos</a>
+<a href='#precios'>Precios</a>
+<a href='#sucursales'>Sucursales</a>
+</div>
+</nav>
+</header>
+
+<div class='hero'>
+<div class='hero-box'>
+<h1>Buen Gusto Boedo</h1>
+<h3>Panadería • Confitería • Cafetería</h3>
+<p>Productos frescos todos los días.</p>
+<a class='btn' href='https://wa.me/5491158666927'>Pedir por WhatsApp</a>
+</div>
+</div>
+
+<section id='productos'>
+<h2>Nuestros Productos</h2>
+<div class='grid'>
+<div class='card'><img src='https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=800'><h3>Facturas</h3></div>
+<div class='card'><img src='https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=800'><h3>Medialunas</h3></div>
+<div class='card'><img src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=800'><h3>Tortas</h3></div>
+<div class='card'><img src='https://images.unsplash.com/photo-1528735602780-2552fd46c7af?q=80&w=800'><h3>Sándwiches de Miga</h3></div>
+</div>
+</section>
+
+<section id='precios'>
+<h2>Precios</h2>
+<div class='prices'>
+<div class='price'><h3>Facturas</h3><p>Unidad $1.100</p><p>Media docena $6.600</p><p>Docena $12.000</p></div>
+<div class='price'><h3>Panificados</h3><p>Pan miñón y flauta $4.000/kg</p><p>Figacitas, almancitos, pan de mesa, pan negro y salvado $4.500/kg</p></div>
+<div class='price'><h3>Sándwiches de miga</h3><p>Tradicionales $2.500</p><p>Especiales $2.700</p><p>Súper especiales $3.300</p></div>
+<div class='price'><h3>Especialidades</h3><p>Masas secas 1/4 $6.500</p><p>Chipá 1/4 $6.500</p><p>Criollitos 1/4 $3.300</p><p>Bizcochitos 1/4 $3.300</p><p>Cuarterío surtido 1/4 $5.000</p></div>
+</div>
+</section>
+
+<section>
+<div class='delivery'>
+<h2>🚚 Delivery</h2>
+<p>Realizá tu pedido y pagá con Mercado Pago en cualquiera de nuestras sucursales.</p>
+</div>
+</section>
+
+<section id='sucursales'>
+<h2>Sucursales</h2>
+<div class='locals'>
+<div class='local'><b>Av. Boedo 1633</b><br>+54 9 11 5866-6927</div>
+<div class='local'><b>Av. Boedo 476</b><br>+54 9 11 5489-4193</div>
+<div class='local'><b>Av. San Juan 4132</b><br>+54 9 11 6664-4347</div>
+<div class='local'><b>Av. La Plata 1201</b><br>+54 9 11 7660-7687</div>
+</div>
+</section>
+
+<section>
+<h2>Horarios</h2>
+<p style='text-align:center'>Lunes a Sábado: 7:00 a 21:00 hs<br>Domingos: 7:00 a 20:00 hs</p>
+<h2>Instagram</h2>
+<p style='text-align:center'>@buengustoboedo</p>
+</section>
+
+<footer>© Buen Gusto Boedo</footer>
+<a class='whatsapp' href='https://wa.me/5491158666927'>💬</a>
+</body></html>
